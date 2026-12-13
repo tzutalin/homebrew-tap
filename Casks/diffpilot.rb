@@ -1,6 +1,6 @@
 cask "diffpilot" do
-  version "0.1.6"
-  sha256 "a650c8898d4b0f1e62490c07b1bf6f6d1499df17ea9767dfea2acff9a485031e"
+  version "0.1.7"
+  sha256 "f54bd647c89281f2f4ccd1b5ccb496f93ac2b7c6765fa78e87d24dcf7cac3be6"
 
   url "https://github.com/tzutalin/DiffPilot/releases/download/v#{version}/DiffPilot-#{version}-universal.dmg"
   name "DiffPilot"
